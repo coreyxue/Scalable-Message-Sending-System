@@ -1,0 +1,10 @@
+# shared/ is not installed as a pip package.
+# Each service venv gains access to it via a messaging.pth file that adds
+# the repo root to sys.path (written by `make venv`).
+#
+# This file exists for documentation and IDE support only.
+
+[project]
+name = "messaging-shared"
+version = "0.1.0"
+requires-python = ">=3.9"

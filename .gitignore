@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Pytest
+.pytest_cache/
+
+# Environment files
+.env
+
+# Node
+node_modules/
+
+# Editor
+.DS_Store
+.idea/
+.vscode/
+.claude/
